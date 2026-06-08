@@ -1,0 +1,8 @@
+.claude-memory
+.netlify
+.vercel
+.vercelignore
+AGENTS.md
+server.js
+whatsapp-audio.wav
+assets/logo-edcon-transparent-preview.png
